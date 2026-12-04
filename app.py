@@ -31,6 +31,130 @@ ROUTE_BADGE_COLORS = {
     "HYBRID": "violet",
 }
 
+_LIGHT_MODE_CSS = """
+<style>
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stHeader"],
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    color-scheme: light !important;
+}
+
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div:first-child {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+    border-right: 1px solid #e2e8f0;
+    color-scheme: light !important;
+}
+
+.stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp h5, .stApp h6,
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stMarkdownContainer"] strong,
+[data-testid="stWidgetLabel"] p,
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricValue"] {
+    color: #0f172a !important;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: #475569 !important;
+}
+
+[data-testid="stMetric"] {
+    background-color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+}
+
+[data-testid="stExpander"],
+[data-testid="stExpander"] details {
+    background-color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary p {
+    color: #0f172a !important;
+}
+
+[data-testid="stChatMessage"] {
+    background-color: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+}
+
+[data-testid="stBaseButton-secondary"],
+.stButton > button {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+[data-testid="stBaseButton-secondary"]:hover,
+.stButton > button:hover {
+    background-color: #f1f5f9 !important;
+    border-color: #0f766e !important;
+    color: #0f766e !important;
+}
+
+[data-testid="stChatInput"],
+[data-testid="stChatInput"] > div,
+[data-testid="stChatInput"] textarea {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+[data-testid="stCode"],
+[data-testid="stCode"] pre,
+pre,
+:not(pre) > code {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    border-color: #e2e8f0 !important;
+}
+
+[data-testid="stAlert"] p {
+    color: #0f172a !important;
+}
+
+label[data-baseweb="checkbox"]:has(input[aria-checked="false"]) > div:first-child {
+    background-color: #cbd5e1 !important;
+    border: 1px solid #94a3b8 !important;
+}
+
+hr {
+    border-color: #e2e8f0 !important;
+}
+</style>
+"""
+
+_LIGHT_CHART_INVERT_CSS = """
+<style>
+[data-testid="stVegaLiteChart"],
+[data-testid="stDataFrame"] {
+    filter: invert(1) hue-rotate(180deg);
+}
+</style>
+"""
+
+
+def _apply_theme_css(dark_mode: bool) -> None:
+    """Apply Light mode CSS overrides when the sidebar toggle is switched off."""
+    if dark_mode:
+        return
+    st.html(_LIGHT_MODE_CSS)
+    base_theme_type = getattr(getattr(st.context, "theme", None), "type", None)
+    if base_theme_type != "light":
+        st.html(_LIGHT_CHART_INVERT_CSS)
+
 
 @st.cache_resource
 def _cached_portfolio_engine():
@@ -104,6 +228,11 @@ def _render_sidebar() -> str | None:
     summary = engine.get_summary()
 
     with st.sidebar:
+        st.toggle(
+            "Dark mode",
+            key="dark_mode",
+            help="Toggle between dark and light appearance (native switcher also in ⋮ → Settings).",
+        )
         st.header("Portfolio KPIs", divider="gray")
         provider, model_name, _ = detect_llm_config()
         if provider and model_name:
@@ -167,8 +296,10 @@ def _render_sidebar() -> str | None:
 
 def main() -> None:
     st.session_state.setdefault("messages", [])
+    st.session_state.setdefault("dark_mode", True)
 
     sidebar_prompt = _render_sidebar()
+    _apply_theme_css(bool(st.session_state.dark_mode))
 
     st.title("fin-agent-rag: Financial research & wealth copilot")
     st.caption(

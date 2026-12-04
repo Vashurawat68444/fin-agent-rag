@@ -7,5 +7,17 @@ textColor = "#f8fafc"
 baseRadius = "0.5rem"
 showWidgetBorder = true
 
+[theme.light]
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
+textColor = "#0f172a"
+
+[theme.dark]
+primaryColor = "#14b8a6"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#f8fafc"
+
 [server]
 headless = true
