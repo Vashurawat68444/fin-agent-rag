@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
+textColor = "#0f172a"
+baseRadius = "0.5rem"
+showWidgetBorder = true
+
+[server]
+headless = true

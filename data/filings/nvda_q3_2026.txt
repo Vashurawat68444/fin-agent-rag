@@ -1,0 +1,23 @@
+NVIDIA CORPORATION (NVDA) — Q3 2026 EARNINGS & GUIDANCE SUMMARY
+Quarter Ended: October 25, 2026 | Filing Reference: Form 10-Q / Q3 2026 Summary
+
+1. CONSOLIDATED FINANCIAL RESULTS
+NVIDIA Corporation delivered record Q3 2026 revenue of $46.20 billion, up 31.7% year-over-year (YoY) from $35.08 billion in Q3 2025 and up 11.4% sequentially from Q2 2026. GAAP gross profit reached $34.37 billion, translating to a GAAP gross margin of 74.4% (Non-GAAP gross margin of 75.0%, down 60 basis points YoY as next-generation rack-scale Blackwell Ultra systems ramped into high-volume production).
+
+GAAP operating expenses totaled $4.62 billion, consisting of $3.55 billion in research and development (R&D) and $1.07 billion in selling, general, and administrative (SG&A) costs. GAAP operating income grew 36.0% YoY to $29.75 billion, achieving an operating margin of 64.4%. GAAP net income was $25.60 billion, with GAAP diluted EPS of $1.05 and Non-GAAP diluted EPS of $1.11.
+
+2. SEGMENT REVENUE PERFORMANCE
+- Data Center: $41.15 billion (+33.7% YoY), representing 89.1% of total company revenue. Within Data Center, compute revenue was $35.80 billion on broad hyperscaler, enterprise, and sovereign AI deployments of Blackwell GB200 and GB300 NVL72 rack-scale systems. Networking revenue rose 44.6% YoY to $5.35 billion, fueled by Spectrum-X Ethernet AI fabric and Quantum-X InfiniBand switches.
+- Gaming and AI PC: $3.55 billion (+8.2% YoY), driven by sustained demand for GeForce RTX 50-series desktop and notebook GPUs.
+- Professional Visualization: $0.58 billion (+19.3% YoY), supported by RTX workstation and Omniverse Enterprise adoption across industrial digital twins.
+- Automotive and Robotics: $0.56 billion (+24.7% YoY), reflecting initial volume production of NVIDIA DRIVE Thor platforms across global automotive OEMs.
+- OEM and Other: $0.36 billion (+6.5% YoY).
+
+3. CASH FLOW, BALANCE SHEET, AND CAPITAL ALLOCATION
+NVIDIA ended Q3 2026 with $48.90 billion in cash, cash equivalents, and marketable securities and $8.45 billion in total debt. Quarterly operating cash flow was $24.80 billion and free cash flow was $23.90 billion. The company returned $12.60 billion to shareholders during the quarter through $12.35 billion in share repurchases and $0.25 billion in quarterly cash dividends.
+
+4. Q4 2026 GUIDANCE AND STRATEGIC OUTLOOK
+For Q4 2026, NVIDIA expects revenue of $49.50 billion, plus or minus 2% (a range of $48.51 billion to $50.49 billion). GAAP and Non-GAAP gross margins are guided to 74.0% and 74.6%, respectively, plus or minus 50 basis points. GAAP operating expenses are projected at approximately $4.85 billion (Non-GAAP operating expenses of ~$3.55 billion). Management noted that Blackwell Ultra (B300) yields and shipments are scaling ahead of plan, while hyperscaler demand continues to outpace CoWoS-L advanced packaging capacity into mid-2027. The next-generation Vera Rubin architecture remains on schedule for initial customer sampling in the second half of 2027.
+
+5. RISK FACTORS AND CUSTOMER CONCENTRATION
+Management highlighted several key operational and regulatory risks: ongoing export control restrictions limiting sales of high-performance AI accelerators to restricted jurisdictions, high customer concentration with the top four hyperscale cloud providers accounting for approximately 46% of Data Center revenue, and potential supply constraints in leading-edge foundry wafers, HBM4 memory stacks, and advanced packaging capacity.

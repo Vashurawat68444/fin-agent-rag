@@ -1,0 +1,16 @@
+Ticker,Asset_Class,Shares,Avg_Cost,Current_Price,Sector,Risk_Rating
+AAPL,Equity,120,178.50,242.00,Technology,Medium
+NVDA,Equity,150,92.00,148.50,Technology,High
+MSFT,Equity,65,365.00,458.00,Technology,Low
+GOOGL,Equity,95,142.00,194.00,Communication Services,Medium
+AMZN,Equity,80,158.00,224.00,Consumer Discretionary,Medium
+META,Equity,35,440.00,612.00,Communication Services,High
+JPM,Equity,90,168.00,248.00,Financials,Medium
+V,Equity,55,255.00,326.00,Financials,Low
+JNJ,Equity,85,159.00,154.00,Healthcare,Low
+UNH,Equity,30,505.00,562.00,Healthcare,Medium
+XOM,Equity,110,104.00,118.50,Energy,Medium
+PG,Equity,75,152.00,171.00,Consumer Staples,Low
+BND,Fixed Income,320,73.50,74.20,Fixed Income,Low
+TLT,Fixed Income,140,94.00,89.50,Fixed Income,Medium
+GLD,Commodity,70,198.00,256.00,Commodities,Medium

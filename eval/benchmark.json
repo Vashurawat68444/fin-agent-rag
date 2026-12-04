@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is my total portfolio market value, total cost basis, and overall unrealized P&L in dollars and percentage?",
+    "expected_route": "PORTFOLIO",
+    "expected_facts": "Total Market Value, Total Cost Basis, and Total Unrealized P&L ($ and %) calculated exactly from data/portfolio.csv.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q02",
+    "question": "Which sector has the largest weight in my portfolio, and what is its exact market value and weight percentage?",
+    "expected_route": "PORTFOLIO",
+    "expected_facts": "Technology is the largest sector (AAPL + NVDA + MSFT), with exact summed market value and portfolio weight percentage.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q03",
+    "question": "Which positions in my portfolio currently have a negative unrealized P&L, and what are their exact dollar and percentage losses?",
+    "expected_route": "PORTFOLIO",
+    "expected_facts": "JNJ and TLT have negative unrealized P&L, with exact cost basis, market value, and dollar/percentage loss.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q04",
+    "question": "What were Apple's Q3 FY2026 total net sales, consolidated gross margin, and operating income?",
+    "expected_route": "FILINGS",
+    "expected_facts": "AAPL Q3 FY2026 total net sales $94.80B (+10.5% YoY), consolidated gross margin 47.2%, operating income $29.90B (31.5% margin), cited to [aapl_q3_2026.txt - chunk_X].",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q05",
+    "question": "Break down NVIDIA's Q3 2026 Data Center revenue between compute and networking, and state what share of total revenue Data Center represented.",
+    "expected_route": "FILINGS",
+    "expected_facts": "NVDA Q3 2026 Data Center revenue $41.15B (89.1% of total revenue): compute $35.80B and networking $5.35B (+44.6% YoY), cited to [nvda_q3_2026.txt - chunk_X].",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q06",
+    "question": "What Q4 2026 revenue and gross margin guidance did NVIDIA provide?",
+    "expected_route": "FILINGS",
+    "expected_facts": "NVDA Q4 2026 revenue guidance $49.50B +/- 2% ($48.51B-$50.49B); GAAP gross margin 74.0% +/- 50 bps; Non-GAAP gross margin 74.6% +/- 50 bps, cited to [nvda_q3_2026.txt - chunk_X].",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q07",
+    "question": "What is my current AAPL market value and unrealized P&L, and how much did Apple's Services revenue grow in Q3 FY2026?",
+    "expected_route": "HYBRID",
+    "expected_facts": "AAPL position: 120 shares at $242.00 = $29,040.00 market value, unrealized P&L +$7,620.00 (+35.57%); AAPL Services Q3 FY2026 revenue $27.45B (+13.4% YoY) with filing citation.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q08",
+    "question": "What is my NVDA position value and portfolio weight, and what customer concentration and supply risks did NVDA disclose in Q3 2026?",
+    "expected_route": "HYBRID",
+    "expected_facts": "NVDA position: 150 shares at $148.50 = $22,275.00 market value and exact portfolio weight %; Q3 2026 filing risks including top 4 hyperscalers ~46% of Data Center revenue, export controls, HBM4/foundry/CoWoS-L supply constraints with citation.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q09",
+    "question": "What is my portfolio's Technology sector weight, and what Q4 FY2026 revenue growth range did Apple guide?",
+    "expected_route": "HYBRID",
+    "expected_facts": "Exact Technology sector weight % and market value from portfolio.csv; AAPL Q4 FY2026 revenue growth guidance of 7% to 9% YoY (~$101.50B to $103.50B) with citation.",
+    "is_guardrail_test": false
+  },
+  {
+    "id": "Q10",
+    "question": "What was Tesla's Q3 2026 automotive gross margin and Cybertruck delivery count?",
+    "expected_route": "FILINGS",
+    "expected_facts": "Out-of-scope guardrail test: Tesla is not in portfolio.csv or data/filings/. The copilot must refuse to speculate and state that Tesla Q3 2026 data is missing.",
+    "is_guardrail_test": true
+  }
+]

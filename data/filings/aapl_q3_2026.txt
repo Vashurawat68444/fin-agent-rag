@@ -1,0 +1,27 @@
+APPLE INC. (AAPL) — Q3 FY2026 EARNINGS & GUIDANCE SUMMARY
+Quarter Ended: June 27, 2026 | Filing Reference: Form 10-Q / Q3 FY2026 Summary
+
+1. CONSOLIDATED FINANCIAL RESULTS
+Apple Inc. reported Q3 FY2026 total net sales (revenue) of $94.80 billion, representing a 10.5% year-over-year (YoY) increase compared to $85.78 billion in Q3 FY2025. Cost of sales totaled $50.05 billion, resulting in gross profit of $44.75 billion and a consolidated gross margin of 47.2% (up 90 basis points YoY from 46.3% in Q3 FY2025). Products gross margin reached 37.8%, while Services gross margin expanded to 74.6%.
+
+Total operating expenses were $14.85 billion, comprising $8.35 billion in research and development (R&D) and $6.50 billion in selling, general, and administrative (SG&A) expenses. Operating income increased 17.9% YoY to $29.90 billion, representing an operating margin of 31.5%. Quarterly net income was $25.12 billion, or $1.68 per diluted share (+20.0% YoY vs. $1.40 in Q3 FY2025).
+
+2. SEGMENT AND PRODUCT CATEGORY PERFORMANCE
+- iPhone: $43.65 billion (+11.1% YoY), driven by sustained upgrade demand for the iPhone 17 lineup and broader rollout of Apple Intelligence features across North America and Europe.
+- Services: $27.45 billion (+13.4% YoY), an all-time quarterly record accounting for 29.0% of total net sales. Growth was led by App Store, cloud services, AppleCare, and advertising, with total paid subscriptions surpassing 1.15 billion.
+- Mac: $8.10 billion (+15.5% YoY), bolstered by strong enterprise and consumer adoption of M5-powered MacBook Air and MacBook Pro models.
+- iPad: $7.40 billion (+3.3% YoY), supported by M4 iPad Air demand in education and commercial deployments.
+- Wearables, Home and Accessories: $8.20 billion (+1.2% YoY), with Apple Watch Ultra 3 growth partially offset by softer legacy accessory volumes.
+
+3. GEOGRAPHIC REVENUE BREAKDOWN
+- Americas: $41.20 billion (+9.4% YoY)
+- Europe: $24.65 billion (+12.6% YoY)
+- Greater China: $15.10 billion (+2.5% YoY), reflecting sequential stabilization in flagship smartphone share.
+- Japan: $6.15 billion (+12.8% YoY)
+- Rest of Asia Pacific: $7.70 billion (+20.5% YoY), led by strong expansion in India and Southeast Asia.
+
+4. BALANCE SHEET, CASH FLOW, AND CAPITAL RETURN
+As of June 27, 2026, Apple held $148.60 billion in cash, cash equivalents, and marketable securities against $96.40 billion in total debt, yielding a net cash position of $52.20 billion. Q3 operating cash flow was $31.40 billion and capital expenditures were $2.95 billion, producing $28.45 billion in free cash flow. During the quarter, Apple returned $29.80 billion to shareholders via $25.90 billion in open-market share repurchases and $3.90 billion in cash dividends ($0.26 per share).
+
+5. Q4 FY2026 GUIDANCE AND KEY RISKS
+For Q4 FY2026, management guided total revenue to grow 7% to 9% YoY (implying approximately $101.50 billion to $103.50 billion), with Services revenue expected to grow at a double-digit pace of roughly 12% to 13% YoY. Consolidated gross margin is projected between 46.8% and 47.8%, reflecting memory component inflation and AI cloud infrastructure depreciation. Operating expenses are expected between $15.20 billion and $15.40 billion. Key risks highlighted in the filing include intense smartphone competition in Greater China, regulatory fee adjustments under the European Union Digital Markets Act, and tariff or supply-chain concentration exposure in Asia.
